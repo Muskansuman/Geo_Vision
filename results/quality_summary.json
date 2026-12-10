@@ -1,0 +1,268 @@
+{
+  "run_id": "3fe74c7a-279c-4ec7-9e16-88eaf06cb13c",
+  "by_rule": [
+    {
+      "rule_id": "DQ-001",
+      "status": "PASS",
+      "count": 4
+    },
+    {
+      "rule_id": "DQ-002",
+      "status": "PASS",
+      "count": 4
+    },
+    {
+      "rule_id": "DQ-003",
+      "status": "FAIL",
+      "count": 1
+    },
+    {
+      "rule_id": "DQ-003",
+      "status": "PASS",
+      "count": 3
+    },
+    {
+      "rule_id": "DQ-004",
+      "status": "FAIL",
+      "count": 1
+    },
+    {
+      "rule_id": "DQ-004",
+      "status": "PASS",
+      "count": 3
+    },
+    {
+      "rule_id": "DQ-005",
+      "status": "PASS",
+      "count": 4
+    },
+    {
+      "rule_id": "DQ-006",
+      "status": "FAIL",
+      "count": 1
+    },
+    {
+      "rule_id": "DQ-006",
+      "status": "PASS",
+      "count": 3
+    }
+  ],
+  "results": [
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-001",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "True",
+      "expected_value": "True",
+      "message": "Source asset exists."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-002",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "True",
+      "expected_value": "True",
+      "message": "Raster opened successfully."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-003",
+      "status": "FAIL",
+      "severity": "HIGH",
+      "observed_value": null,
+      "expected_value": "EPSG:32643",
+      "message": "CRS is missing or differs from expected CRS."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-004",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "128x96",
+      "expected_value": ">=32x>=32",
+      "message": "Raster dimensions are within limits."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-005",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "3",
+      "expected_value": ">=1",
+      "message": "Raster contains bands."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-006",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "0.021322",
+      "expected_value": "<=0.2",
+      "message": "Nodata ratio is acceptable."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-001",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "True",
+      "expected_value": "True",
+      "message": "Source asset exists."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-002",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "True",
+      "expected_value": "True",
+      "message": "Raster opened successfully."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-003",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "EPSG:32643",
+      "expected_value": "EPSG:32643",
+      "message": "CRS is valid."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-004",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "128x96",
+      "expected_value": ">=32x>=32",
+      "message": "Raster dimensions are within limits."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-005",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "3",
+      "expected_value": ">=1",
+      "message": "Raster contains bands."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-006",
+      "status": "FAIL",
+      "severity": "MEDIUM",
+      "observed_value": "0.547689",
+      "expected_value": "<=0.2",
+      "message": "Nodata ratio exceeds threshold."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-001",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "True",
+      "expected_value": "True",
+      "message": "Source asset exists."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-002",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "True",
+      "expected_value": "True",
+      "message": "Raster opened successfully."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-003",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "EPSG:32643",
+      "expected_value": "EPSG:32643",
+      "message": "CRS is valid."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-004",
+      "status": "FAIL",
+      "severity": "MEDIUM",
+      "observed_value": "16x16",
+      "expected_value": ">=32x>=32",
+      "message": "Raster dimensions are below configured minimum."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-005",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "3",
+      "expected_value": ">=1",
+      "message": "Raster contains bands."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-006",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "0.007812",
+      "expected_value": "<=0.2",
+      "message": "Nodata ratio is acceptable."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-001",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "True",
+      "expected_value": "True",
+      "message": "Source asset exists."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-002",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "True",
+      "expected_value": "True",
+      "message": "Raster opened successfully."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-003",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "EPSG:32643",
+      "expected_value": "EPSG:32643",
+      "message": "CRS is valid."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-004",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "128x96",
+      "expected_value": ">=32x>=32",
+      "message": "Raster dimensions are within limits."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-005",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "3",
+      "expected_value": ">=1",
+      "message": "Raster contains bands."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-006",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "0.019938",
+      "expected_value": "<=0.2",
+      "message": "Nodata ratio is acceptable."
+    }
+  ]
+}

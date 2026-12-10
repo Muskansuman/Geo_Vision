@@ -1,0 +1,42 @@
+[
+  {
+    "asset_id": "demo-no-crs-002",
+    "status": "PROCESSED",
+    "width": 128,
+    "height": 96,
+    "band_count": 3,
+    "crs": null,
+    "nodata_ratio": 0.021321614583333332,
+    "file_size_bytes": 37160
+  },
+  {
+    "asset_id": "demo-nodata-003",
+    "status": "PROCESSED",
+    "width": 128,
+    "height": 96,
+    "band_count": 3,
+    "crs": "EPSG:32643",
+    "nodata_ratio": 0.5476888020833334,
+    "file_size_bytes": 37278
+  },
+  {
+    "asset_id": "demo-small-004",
+    "status": "PROCESSED",
+    "width": 16,
+    "height": 16,
+    "band_count": 3,
+    "crs": "EPSG:32643",
+    "nodata_ratio": 0.0078125,
+    "file_size_bytes": 1152
+  },
+  {
+    "asset_id": "demo-valid-001",
+    "status": "PROCESSED",
+    "width": 128,
+    "height": 96,
+    "band_count": 3,
+    "crs": "EPSG:32643",
+    "nodata_ratio": 0.019938151041666668,
+    "file_size_bytes": 37278
+  }
+]

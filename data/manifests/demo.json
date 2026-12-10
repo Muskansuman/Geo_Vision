@@ -1,0 +1,34 @@
+[
+  {
+    "asset_id": "demo-valid-001",
+    "provider": "DemoProvider",
+    "collection": "demo",
+    "asset_uri": "data/sample/valid_scene.tif",
+    "expected_crs": "EPSG:32643",
+    "region_id": "region-a"
+  },
+  {
+    "asset_id": "demo-no-crs-002",
+    "provider": "DemoProvider",
+    "collection": "demo",
+    "asset_uri": "data/sample/missing_crs.tif",
+    "expected_crs": "EPSG:32643",
+    "region_id": "region-a"
+  },
+  {
+    "asset_id": "demo-nodata-003",
+    "provider": "DemoProvider",
+    "collection": "demo",
+    "asset_uri": "data/sample/high_nodata.tif",
+    "expected_crs": "EPSG:32643",
+    "region_id": "region-b"
+  },
+  {
+    "asset_id": "demo-small-004",
+    "provider": "DemoProvider",
+    "collection": "demo",
+    "asset_uri": "data/sample/small_scene.tif",
+    "expected_crs": "EPSG:32643",
+    "region_id": "region-b"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "run_id": "3fe74c7a-279c-4ec7-9e16-88eaf06cb13c",
+  "summary": "3 failed quality checks across 3 assets.",
+  "failure_groups": [
+    {
+      "rule_id": "DQ-006",
+      "failure_count": 1
+    },
+    {
+      "rule_id": "DQ-004",
+      "failure_count": 1
+    },
+    {
+      "rule_id": "DQ-003",
+      "failure_count": 1
+    }
+  ],
+  "evidence": [
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-003",
+      "status": "FAIL",
+      "severity": "HIGH",
+      "observed_value": null,
+      "expected_value": "EPSG:32643",
+      "message": "CRS is missing or differs from expected CRS."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-004",
+      "status": "FAIL",
+      "severity": "MEDIUM",
+      "observed_value": "16x16",
+      "expected_value": ">=32x>=32",
+      "message": "Raster dimensions are below configured minimum."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-006",
+      "status": "FAIL",
+      "severity": "MEDIUM",
+      "observed_value": "0.547689",
+      "expected_value": "<=0.2",
+      "message": "Nodata ratio exceeds threshold."
+    }
+  ],
+  "recommendations": [
+    "Review nodata masks and acquisition/processing footprint; confirm whether the configured nodata threshold is appropriate.",
+    "Check provider export settings and the minimum spatial resolution requirement.",
+    "Inspect provider CRS metadata and confirm the expected coordinate reference system before downstream spatial analysis."
+  ],
+  "limitations": "Recommendations are rule-based hypotheses, not verified root causes. All evidence is retrieved read-only from the local database."
+}

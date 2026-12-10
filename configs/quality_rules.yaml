@@ -1,0 +1,12 @@
+version: "1.0"
+thresholds:
+  min_width: 32
+  min_height: 32
+  max_nodata_ratio: 0.20
+rules:
+  - DQ-001
+  - DQ-002
+  - DQ-003
+  - DQ-004
+  - DQ-005
+  - DQ-006
