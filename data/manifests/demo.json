@@ -5,7 +5,8 @@
     "collection": "demo",
     "asset_uri": "data/sample/valid_scene.tif",
     "expected_crs": "EPSG:32643",
-    "region_id": "region-a"
+    "region_id": "region-a",
+    "acquired_at": "2026-12-01T10:00:00Z"
   },
   {
     "asset_id": "demo-no-crs-002",
@@ -13,7 +14,8 @@
     "collection": "demo",
     "asset_uri": "data/sample/missing_crs.tif",
     "expected_crs": "EPSG:32643",
-    "region_id": "region-a"
+    "region_id": "region-a",
+    "acquired_at": "2026-12-02T10:00:00Z"
   },
   {
     "asset_id": "demo-nodata-003",
@@ -21,7 +23,8 @@
     "collection": "demo",
     "asset_uri": "data/sample/high_nodata.tif",
     "expected_crs": "EPSG:32643",
-    "region_id": "region-b"
+    "region_id": "region-b",
+    "acquired_at": "2026-12-03T10:00:00Z"
   },
   {
     "asset_id": "demo-small-004",
@@ -29,6 +32,7 @@
     "collection": "demo",
     "asset_uri": "data/sample/small_scene.tif",
     "expected_crs": "EPSG:32643",
-    "region_id": "region-b"
+    "region_id": "region-b",
+    "acquired_at": "2026-12-04T10:00:00Z"
   }
 ]
