@@ -1,7 +1,11 @@
 {
-  "run_id": "3fe74c7a-279c-4ec7-9e16-88eaf06cb13c",
-  "summary": "3 failed quality checks across 3 assets.",
+  "run_id": "69d6e9dc-913f-4393-8da8-719e6e1f6bbb",
+  "summary": "5 failed quality checks across 4 assets.",
   "failure_groups": [
+    {
+      "rule_id": "DQ-012",
+      "failure_count": 2
+    },
     {
       "rule_id": "DQ-006",
       "failure_count": 1
@@ -42,6 +46,24 @@
       "observed_value": "0.547689",
       "expected_value": "<=0.2",
       "message": "Nodata ratio exceeds threshold."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-012",
+      "status": "FAIL",
+      "severity": "LOW",
+      "observed_value": "[\"demo-nodata-003\"]",
+      "expected_value": "\"no unintended overlap\"",
+      "message": "Footprint overlaps assets: demo-nodata-003."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-012",
+      "status": "FAIL",
+      "severity": "LOW",
+      "observed_value": "[\"demo-nodata-003\", \"demo-small-004\"]",
+      "expected_value": "\"no unintended overlap\"",
+      "message": "Footprint overlaps assets: demo-nodata-003, demo-small-004."
     }
   ],
   "recommendations": [

@@ -1,5 +1,5 @@
 {
-  "run_id": "3fe74c7a-279c-4ec7-9e16-88eaf06cb13c",
+  "run_id": "69d6e9dc-913f-4393-8da8-719e6e1f6bbb",
   "by_rule": [
     {
       "rule_id": "DQ-001",
@@ -45,6 +45,56 @@
       "rule_id": "DQ-006",
       "status": "PASS",
       "count": 3
+    },
+    {
+      "rule_id": "DQ-007",
+      "status": "SKIPPED",
+      "count": 4
+    },
+    {
+      "rule_id": "DQ-008",
+      "status": "PASS",
+      "count": 4
+    },
+    {
+      "rule_id": "DQ-009",
+      "status": "PASS",
+      "count": 4
+    },
+    {
+      "rule_id": "DQ-010",
+      "status": "PASS",
+      "count": 4
+    },
+    {
+      "rule_id": "DQ-011",
+      "status": "SKIPPED",
+      "count": 4
+    },
+    {
+      "rule_id": "DQ-012",
+      "status": "FAIL",
+      "count": 2
+    },
+    {
+      "rule_id": "DQ-012",
+      "status": "PASS",
+      "count": 1
+    },
+    {
+      "rule_id": "DQ-012",
+      "status": "SKIPPED",
+      "count": 1
+    },
+    {
+      "rule_id": "DQ-013",
+      "status": "SKIPPED",
+      "count": 4
+    },
+    {
+      "rule_id": "DQ-014",
+      "status": "PASS",
+      "count": 4
     }
   ],
   "results": [
@@ -103,6 +153,78 @@
       "message": "Nodata ratio is acceptable."
     },
     {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-007",
+      "status": "SKIPPED",
+      "severity": "HIGH",
+      "observed_value": null,
+      "expected_value": null,
+      "message": "ROI or asset bounds unavailable; intersection not evaluated."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-008",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "{\"checksum\": \"f3f6e656941463f8ea9aae7c916d929cd3e8972387c3e5b69da0df40dc56a872\", \"duplicate_of\": null}",
+      "expected_value": "\"unique checksum\"",
+      "message": "Checksum is unique in this batch."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-009",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "[]",
+      "expected_value": "[]",
+      "message": "Required metadata is present."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-010",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "0.0018163849999837112",
+      "expected_value": "\"<= 3600s\"",
+      "message": "Processing completed within SLA."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-011",
+      "status": "SKIPPED",
+      "severity": "HIGH",
+      "observed_value": null,
+      "expected_value": "true",
+      "message": "Coverage completeness evidence unavailable."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-012",
+      "status": "SKIPPED",
+      "severity": "LOW",
+      "observed_value": null,
+      "expected_value": "\"no unintended overlap\"",
+      "message": "Footprint unavailable."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-013",
+      "status": "SKIPPED",
+      "severity": "MEDIUM",
+      "observed_value": null,
+      "expected_value": null,
+      "message": "Temporal cadence/timestamp unavailable."
+    },
+    {
+      "asset_id": "demo-no-crs-002",
+      "rule_id": "DQ-014",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "[3, 3, 3, 3]",
+      "expected_value": "\"one consistent band count\"",
+      "message": "Band count is consistent within collection."
+    },
+    {
       "asset_id": "demo-nodata-003",
       "rule_id": "DQ-001",
       "status": "PASS",
@@ -155,6 +277,78 @@
       "observed_value": "0.547689",
       "expected_value": "<=0.2",
       "message": "Nodata ratio exceeds threshold."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-007",
+      "status": "SKIPPED",
+      "severity": "HIGH",
+      "observed_value": "[75.00000000000001, 28.016588189920537, 75.01302141728938, 28.025254985930832]",
+      "expected_value": null,
+      "message": "ROI or asset bounds unavailable; intersection not evaluated."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-008",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "{\"checksum\": \"3240c00ac3aecf076479c1698a7057673c74d5c274ef96ea759a7597285fb149\", \"duplicate_of\": null}",
+      "expected_value": "\"unique checksum\"",
+      "message": "Checksum is unique in this batch."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-009",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "[]",
+      "expected_value": "[]",
+      "message": "Required metadata is present."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-010",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "0.002322837000065192",
+      "expected_value": "\"<= 3600s\"",
+      "message": "Processing completed within SLA."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-011",
+      "status": "SKIPPED",
+      "severity": "HIGH",
+      "observed_value": null,
+      "expected_value": "true",
+      "message": "Coverage completeness evidence unavailable."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-012",
+      "status": "PASS",
+      "severity": "LOW",
+      "observed_value": "[]",
+      "expected_value": "\"no unintended overlap\"",
+      "message": "No footprint overlap detected."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-013",
+      "status": "SKIPPED",
+      "severity": "MEDIUM",
+      "observed_value": null,
+      "expected_value": null,
+      "message": "Temporal cadence/timestamp unavailable."
+    },
+    {
+      "asset_id": "demo-nodata-003",
+      "rule_id": "DQ-014",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "[3, 3, 3, 3]",
+      "expected_value": "\"one consistent band count\"",
+      "message": "Band count is consistent within collection."
     },
     {
       "asset_id": "demo-small-004",
@@ -211,6 +405,78 @@
       "message": "Nodata ratio is acceptable."
     },
     {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-007",
+      "status": "SKIPPED",
+      "severity": "HIGH",
+      "observed_value": "[75.00000000000001, 28.023810613834875, 75.00162767717808, 28.025254985930832]",
+      "expected_value": null,
+      "message": "ROI or asset bounds unavailable; intersection not evaluated."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-008",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "{\"checksum\": \"d728a9b3dd02453fc2685314c8a2f77dfe6936110c41fb3fc0bdf69ca2c19bb3\", \"duplicate_of\": null}",
+      "expected_value": "\"unique checksum\"",
+      "message": "Checksum is unique in this batch."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-009",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "[]",
+      "expected_value": "[]",
+      "message": "Required metadata is present."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-010",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "0.0017848570000751351",
+      "expected_value": "\"<= 3600s\"",
+      "message": "Processing completed within SLA."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-011",
+      "status": "SKIPPED",
+      "severity": "HIGH",
+      "observed_value": null,
+      "expected_value": "true",
+      "message": "Coverage completeness evidence unavailable."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-012",
+      "status": "FAIL",
+      "severity": "LOW",
+      "observed_value": "[\"demo-nodata-003\"]",
+      "expected_value": "\"no unintended overlap\"",
+      "message": "Footprint overlaps assets: demo-nodata-003."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-013",
+      "status": "SKIPPED",
+      "severity": "MEDIUM",
+      "observed_value": null,
+      "expected_value": null,
+      "message": "Temporal cadence/timestamp unavailable."
+    },
+    {
+      "asset_id": "demo-small-004",
+      "rule_id": "DQ-014",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "[3, 3, 3, 3]",
+      "expected_value": "\"one consistent band count\"",
+      "message": "Band count is consistent within collection."
+    },
+    {
       "asset_id": "demo-valid-001",
       "rule_id": "DQ-001",
       "status": "PASS",
@@ -263,6 +529,78 @@
       "observed_value": "0.019938",
       "expected_value": "<=0.2",
       "message": "Nodata ratio is acceptable."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-007",
+      "status": "SKIPPED",
+      "severity": "HIGH",
+      "observed_value": "[75.00000000000001, 28.016588189920537, 75.01302141728938, 28.025254985930832]",
+      "expected_value": null,
+      "message": "ROI or asset bounds unavailable; intersection not evaluated."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-008",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_value": "{\"checksum\": \"858ce0c803040ae15a1034756c655cc73eb175e79460b5d865c9ed5feb9b0f8a\", \"duplicate_of\": null}",
+      "expected_value": "\"unique checksum\"",
+      "message": "Checksum is unique in this batch."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-009",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "[]",
+      "expected_value": "[]",
+      "message": "Required metadata is present."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-010",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "0.02098996800009445",
+      "expected_value": "\"<= 3600s\"",
+      "message": "Processing completed within SLA."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-011",
+      "status": "SKIPPED",
+      "severity": "HIGH",
+      "observed_value": null,
+      "expected_value": "true",
+      "message": "Coverage completeness evidence unavailable."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-012",
+      "status": "FAIL",
+      "severity": "LOW",
+      "observed_value": "[\"demo-nodata-003\", \"demo-small-004\"]",
+      "expected_value": "\"no unintended overlap\"",
+      "message": "Footprint overlaps assets: demo-nodata-003, demo-small-004."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-013",
+      "status": "SKIPPED",
+      "severity": "MEDIUM",
+      "observed_value": null,
+      "expected_value": null,
+      "message": "Temporal cadence/timestamp unavailable."
+    },
+    {
+      "asset_id": "demo-valid-001",
+      "rule_id": "DQ-014",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_value": "[3, 3, 3, 3]",
+      "expected_value": "\"one consistent band count\"",
+      "message": "Band count is consistent within collection."
     }
   ]
 }

@@ -1,0 +1,18 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      GEOVISION_HOME: /app/data
+      DATABASE_PATH: /app/data/geovision.db
+    volumes:
+      - ./data:/app/data
+  dashboard:
+    build: .
+    command: ["streamlit","run","dashboards/streamlit_app.py","--server.address=0.0.0.0"]
+    ports: ["8501:8501"]
+    environment:
+      GEOVISION_HOME: /app/data
+      DATABASE_PATH: /app/data/geovision.db
+    volumes:
+      - ./data:/app/data
